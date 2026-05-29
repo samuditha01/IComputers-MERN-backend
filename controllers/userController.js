@@ -13,7 +13,7 @@ const transporter = nodemailer.createTransport({
 	port: 587,
 	secure: false,
 	auth: {
-		user: "malithdilshan27@gmail.com",
+		user: "samudithakulathunga75@gmail.com",
 		pass: process.env.GMAIL_APP_PASSWORD,
 	},
 });
